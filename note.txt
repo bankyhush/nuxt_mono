@@ -1,0 +1,10 @@
+pnpm add nuxt@latest
+pnpm add nuxt/ui
+pnpm add nuxt/icon
+pnpm add drizzle-orm drizzle-kit pg
+pnpm add bcryptjs jsonwebtoken cookie nodemailer
+pnpm add -D dotenv
+pnpm add vue-toastification
+pnpm add -D drizzle-kit
+pnpm drizzle-kit generate
+pnpm drizzle-kit push
